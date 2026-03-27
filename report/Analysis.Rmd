@@ -1,0 +1,48 @@
+---
+title: "Political Regime Changes Following World War II"
+author: "Toni Idowu"  
+date: "`r format(Sys.Date(), '%B %d, %Y')`"
+output: html_document
+---
+
+## Introduction
+
+The years immediately following World War II witnessed dramatic political transformations across the globe. This analysis examines how countries rebuilt their political systems during the decade from 1946 to 1955 using the Polity5 dataset from the Center for Systemic Peace. The Polity5 dataset tracks democratic and autocratic governance patterns for countries worldwide from 1800 to 2018, making it an ideal resource for understanding this critical period in modern political history.
+
+**Data Set Description:**
+The Polity5 dataset contains annual observations for over 160 countries, measuring various aspects of political authority and regime characteristics. The key variable I use is the polity2 score, which ranges from negative 10 (representing full autocracy) to positive 10 (representing full democracy). This score combines evaluations of how leaders are selected, what constraints exist on executive power, and how open political competition is within each country.
+
+**Analysis Objectives:**
+My primary goal is to understand the overall trajectory of political regimes during the post-WW2 decade. Specifically, I aim to examine whether countries globally moved toward more democratic governance, remained stable, or shifted toward authoritarian rule during this period. I will explore these questions through summary statistics and visualizations that reveal patterns in how political systems evolved as nations transitioned from wartime to peacetime and as the early Cold War began to reshape international politics.
+
+## Data Loading
+
+```{r load-data, message=FALSE, warning=FALSE}
+source(here::here("code", "01_load_data.R"))
+```
+
+## Summary Statistics Table
+
+To get a sense of what political regimes looked like during this period, I calculated summary statistics for the polity2 scores across all countries from 1946 to 1955.
+
+```{r summary-table}
+source(here::here("code", "02_table.R"))
+```
+
+**Table Description:**
+This table shows the distribution of polity scores during the post-WW2 decade. The mean and median scores tell us about the typical level of democracy or autocracy across all countries during this period. Looking at the minimum and maximum values reveals the full range of political systems that existed, spanning from completely autocratic regimes (negative 10) to fully democratic ones (positive 10). The standard deviation gives us a sense of how varied political systems were around the world.
+
+## Regime Trends Over Time
+
+Beyond looking at overall statistics, I wanted to see how political systems evolved year by year during this decade. The line chart below shows the average polity score for each year from 1946 to 1955.
+
+```{r yearly-trends, fig.width=8, fig.height=5, warning=FALSE}
+source(here::here("code", "03_figure.R"))
+```
+
+**Figure Description:**
+This line graph displays the average polity score across all countries for each year from 1946 through 1955. Each point represents one year's global average, and the line connecting them shows the overall trend during the decade. If the line moves upward over time, that would indicate a general shift toward more democratic governance worldwide. A downward trend would suggest movement toward more autocratic rule.
+
+## Conclusion
+
+This analysis provides an initial look at how political regimes changed during the decade following World War II. The summary statistics revealed the diversity of political systems that existed during this period, while the trend visualization showed how governance patterns evolved year by year across the globe. These findings lay the groundwork for deeper investigation into regional differences, specific country trajectories, and the factors that influenced whether nations moved toward democracy or authoritarianism after the war.
