@@ -28,3 +28,10 @@ The code for the required summary statistics table is located in `code/02_table.
 ## Data
 
 The dataset used in this analysis is the Polity5 dataset (`p5v2018.sav`) from the Center for Systemic Peace, which tracks democratic and autocratic governance patterns for countries worldwide from 1800 to 2018. The full dataset is included in the `data` folder of this repository.
+
+## Package Environment
+This project uses `renv` to keep track of the R packages needed to run the 
+analysis. To install them, run:
+```bash
+make install
+```

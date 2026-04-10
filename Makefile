@@ -5,3 +5,6 @@ report/Analysis.html: report/Analysis.Rmd code/01_load_data.R code/02_table.R co
 
 clean:
 	rm -f report/Analysis.html
+	
+install:
+	Rscript -e "renv::restore()"
