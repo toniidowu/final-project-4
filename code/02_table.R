@@ -14,5 +14,5 @@ summary_stats <- ww2_aftermath %>%
     `Standard Deviation`     = round(sd(polity2, na.rm = TRUE), 2)
   )
 
-kable(summary_stats,
-      caption = "Summary Statistics for Polity2 Scores (1946-1955)")
+print(kable(summary_stats,
+      caption = "Summary Statistics for Polity2 Scores (1946-1955)"))

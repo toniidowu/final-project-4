@@ -10,7 +10,7 @@ yearly_avg <- ww2_aftermath %>%
     .groups = "drop"
   )
 
-ggplot(yearly_avg, aes(x = year, y = avg_polity)) +
+p <- ggplot(yearly_avg, aes(x = year, y = avg_polity)) +
   geom_line(color = "steelblue", size = 1.2) +
   geom_point(color = "steelblue", size = 3) +
   labs(

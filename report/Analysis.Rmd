@@ -25,7 +25,7 @@ source(here::here("code", "01_load_data.R"))
 
 To get a sense of what political regimes looked like during this period, I calculated summary statistics for the polity2 scores across all countries from 1946 to 1955.
 
-```{r summary-table}
+```{r summary-table, results='asis'}
 source(here::here("code", "02_table.R"))
 ```
 
@@ -38,6 +38,7 @@ Beyond looking at overall statistics, I wanted to see how political systems evol
 
 ```{r yearly-trends, fig.width=8, fig.height=5, warning=FALSE}
 source(here::here("code", "03_figure.R"))
+p
 ```
 
 **Figure Description:**
