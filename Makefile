@@ -16,9 +16,9 @@ install:
 # Mac/Linux
 docker_report:
 	mkdir -p report
-	docker run --rm -v $$(pwd)/report:/output toniidowu/final-project-4
+	docker run --rm -v $$(pwd)/report:/output purpleprincess/final-project-4
 
 # Windows Git Bash (requires extra leading slash on mount path)
 docker_report_windows:
 	mkdir -p report
-	docker run --rm -v //$$(pwd)/report:/output toniidowu/final-project-4
+	docker run --rm -v //$$(pwd)/report:/output purpleprincess/final-project-4

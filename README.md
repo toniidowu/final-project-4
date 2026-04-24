@@ -21,7 +21,7 @@ The repository is organized into three main folders. The `data` folder contains 
 
 The pre-built Docker image is publicly available on DockerHub:
 
-**[https://hub.docker.com/r/toniidowu/final-project-4](https://hub.docker.com/r/toniidowu/final-project-4)**
+**[https://hub.docker.com/r/purpleprincess/final-project-4](https://hub.docker.com/r/purpleprincess/final-project-4)**
 
 ---
 
@@ -30,10 +30,8 @@ The pre-built Docker image is publicly available on DockerHub:
 From the root of the repository, run:
 
 ```bash
-docker build -t toniidowu/final-project-4 .
+docker build -t purpleprincess/final-project-4 .
 ```
-
-This builds the image using the `Dockerfile`, installs all required R packages via `renv`, and prepares the environment to render the report.
 
 ---
 
